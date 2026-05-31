@@ -1,0 +1,9 @@
+{
+  "foods": [
+    {
+      "name": "ad",
+      "id": "z0eJei1HRtQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

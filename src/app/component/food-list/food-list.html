@@ -1,0 +1,10 @@
+<input type="text" #lisCom>
+<button (click)="addlistComida(lisCom.value)"> Add Comida</button>
+@for (item of listArrayComida; track $index) {
+
+<ul>
+    <li>{{item.name}}</li>
+    <button (click)="delecaoComida(item.id!)">deleção</button>
+</ul>
+
+}
